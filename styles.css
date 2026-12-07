@@ -831,6 +831,41 @@ h2 {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.package-collage {
+  display: grid;
+  gap: 0.4rem;
+  height: 180px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  margin-bottom: 1rem;
+  background: var(--cream-soft);
+  border: 1px solid var(--border);
+}
+
+.package-collage.count-1 {
+  grid-template-columns: 1fr;
+}
+
+.package-collage.count-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.package-collage.count-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.package-collage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .package-card h3 {

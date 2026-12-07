@@ -78,6 +78,7 @@ const PACKAGES = [
     id: "pkg-kids",
     name: "Children's Hair Care Package",
     categoryLabel: "Family & Kids",
+    images: ["assets/product-shampoo.jpg", "assets/product-butter.jpg"],
     description:
       "Gentle, practical essentials for mothers and caregivers to soften children's hair, ease detangling, and keep wash days tear-free.",
     tags: ["Gentle", "Easy Detangling"],
@@ -86,6 +87,7 @@ const PACKAGES = [
     id: "pkg-antilice",
     name: "Anti-Lice & Anti-Dandruff Package",
     categoryLabel: "Scalp Therapy",
+    images: ["assets/product-conditioner.jpg", "assets/product-hair-cream.jpg"],
     description:
       "Targeted scalp-cleansing and conditioning combo to soothe itching, clear flakes, and restore scalp comfort.",
     tags: ["Scalp Relief", "Flake Control"],
@@ -94,6 +96,7 @@ const PACKAGES = [
     id: "pkg-revitalize",
     name: "Hair Therapy & Revitalization Package",
     categoryLabel: "Repair & Steam",
+    images: ["assets/product-ambunu.jpg", "assets/product-agboh.jpg", "assets/product-growth-oil.jpg"],
     description:
       "Combines Ambunu steaming with herbal anti-breakage care and growth oil to rescue dry, brittle, or overworked hair.",
     tags: ["Deep Repair", "Breakage Control"],
@@ -102,6 +105,7 @@ const PACKAGES = [
     id: "pkg-full-bundle",
     name: "Full 7-Piece Hair Care Bundle",
     categoryLabel: "Complete System",
+    images: ["assets/products-display.jpg"],
     description:
       "All seven core Roy's Beauty Care products in one complete routine—from wash day cleansing to daily sealing and styling.",
     tags: ["Best Value", "All 7 Products"],
@@ -179,6 +183,11 @@ function renderPackages() {
     (pkg) => `
     <article class="package-card">
       <div>
+        <div class="package-collage count-${pkg.images.length}">
+          ${pkg.images
+            .map((src) => `<img src="${src}" alt="${pkg.name}" loading="lazy" />`)
+            .join("")}
+        </div>
         <div class="product-category">${pkg.categoryLabel}</div>
         <h3>${pkg.name}</h3>
         <p>${pkg.description}</p>
