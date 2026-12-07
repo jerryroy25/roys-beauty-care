@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roy's Beauty Care — Empower Your Natural Beauty & Glory</title>
+  <meta name="description" content="Nigerian organic hair care products and professional salon services in Karu, Abuja. Home service available and nationwide delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <span>Karu, Abuja &bull; Home Service Available &bull; Nationwide Delivery Across Nigeria</span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-logo" aria-label="Roy's Beauty Care Home">
+        <img src="assets/logo-mark.png" alt="Roy's Beauty Care logo mark" class="brand-mark" />
+        <div class="brand-text">
+          <span class="brand-name">ROY'S BEAUTY CARE</span>
+          <span class="brand-tagline">— empower your natural beauty &amp; glory —</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#products">Products</a>
+        <a href="#services">Salon Services</a>
+        <a href="#packages">Care Packages</a>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#booking" class="btn btn-outline btn-sm hide-mobile">Book Salon</a>
+        <button class="cart-trigger" id="openCartBtn" aria-label="Open shopping bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span>Bag</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="eyebrow">Herbal Hair Care &amp; Salon Studio</span>
+        <h1>Feel Beautiful.<br />Look Powerful.<br /><em>Stay Natural.</em></h1>
+        <p class="hero-subtitle">
+          Practical, herbal-inspired hair care products and expert salon services designed to nourish African hair, soothe your scalp, and fit effortlessly into your everyday routine.
+        </p>
+        <div class="hero-ctas">
+          <a href="#products" class="btn btn-primary">Explore Hair Products</a>
+          <a href="#booking" class="btn btn-gold">Book a Salon Session</a>
+        </div>
+        <div class="hero-highlights">
+          <div class="highlight-item">
+            <strong>7 Core Formulations</strong>
+            <span>Herbal &amp; organic hair care</span>
+          </div>
+          <div class="highlight-item">
+            <strong>Karu, Abuja Salon</strong>
+            <span>In-salon &amp; home service</span>
+          </div>
+          <div class="highlight-item">
+            <strong>Nationwide Delivery</strong>
+            <span>Fast dispatch across Nigeria</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <img src="assets/model-hero.png" alt="Smiling woman with healthy natural curls showcasing Roy's Beauty Care products" />
+        </div>
+        <div class="hero-floating-card">
+          <img src="assets/logo-mark.png" alt="" class="floating-mark" />
+          <div>
+            <strong>Trusted Hair Companion</strong>
+            <span>For women, mothers, kids &amp; men</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Pillars -->
+  <section class="pillars-strip">
+    <div class="container pillars-grid">
+      <div class="pillar">
+        <span class="pillar-icon">🌿</span>
+        <div>
+          <h3>Natural &amp; Herbal</h3>
+          <p>Enriched with Ambunu, rosemary, and plant extracts.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <span class="pillar-icon">💆🏾‍♀️</span>
+        <div>
+          <h3>Salon + Home Care</h3>
+          <p>Daily home routines backed by professional therapy.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <span class="pillar-icon">👨🏾‍👩🏾‍👧🏾</span>
+        <div>
+          <h3>Family Friendly</h3>
+          <p>Gentle enough for children, effective for adults.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <span class="pillar-icon">🚚</span>
+        <div>
+          <h3>Accessible Care</h3>
+          <p>Home service in Abuja &amp; nationwide delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Products Section -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">The Core Collection</span>
+        <h2>Seven Essentials for Healthy, Manageable Hair</h2>
+        <p>Whether you are tackling dryness, breakage, dandruff, or tough detangling, build a simple routine you can maintain with confidence.</p>
+      </div>
+
+      <!-- Product Showcase Banner -->
+      <div class="product-showcase-banner">
+        <div class="showcase-text">
+          <span class="badge-pill">Complete Routine</span>
+          <h3>From Wash Day to Daily Seal</h3>
+          <p>Our seven core formulas work together to cleanse residue, steam and soften strands, soothe the scalp, and lock in lasting moisture.</p>
+          <button class="btn btn-primary btn-sm" id="addFullRoutineBtn">Add All 7 Core Products to Bag</button>
+        </div>
+        <div class="showcase-image">
+          <img src="assets/products-display.png" alt="Roy's Beauty Care product lineup on display pedestals" />
+        </div>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs" role="tablist" aria-label="Filter products by category">
+        <button class="filter-btn active" data-filter="all">All Products (7)</button>
+        <button class="filter-btn" data-filter="cleansing">Cleansing &amp; Steam</button>
+        <button class="filter-btn" data-filter="scalp">Scalp &amp; Anti-Dandruff</button>
+        <button class="filter-btn" data-filter="growth">Growth &amp; Nourishment</button>
+      </div>
+
+      <!-- Product Grid (populated by app.js) -->
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Salon Services & Booking -->
+  <section class="section section-cream" id="services">
+    <div class="container">
+      <div class="services-layout">
+        <div class="services-info">
+          <span class="eyebrow">Professional Salon Studio</span>
+          <h2>Expert Salon Services in Karu, Abuja</h2>
+          <p>Need a fresh revamp before an event, deep steaming therapy, or custom wig care? Visit our Karu studio or request our convenient home service.</p>
+
+          <ul class="services-list">
+            <li>
+              <span class="check-icon">✓</span>
+              <div>
+                <strong>Hair Revamp &amp; Styling</strong>
+                <span>Protective styles, silk presses, braiding, and festive looks.</span>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div>
+                <strong>Wig Restoration</strong>
+                <span>Deep wash, detangling, conditioning, and restyling for tired wigs.</span>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div>
+                <strong>Custom Wig Making</strong>
+                <span>Tailored units crafted for a natural hairline and comfortable fit.</span>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div>
+                <strong>Hair Steaming &amp; Therapy</strong>
+                <span>Hydrating herbal steam treatments for dry, brittle strands.</span>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div>
+                <strong>Organic Hair Treatments</strong>
+                <span>Plant-powered nourishment for natural and relaxed hair.</span>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div>
+                <strong>Hair Loss &amp; Breakage Solutions</strong>
+                <span>Targeted strengthening care to restore fullness and reduce shedding.</span>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div>
+                <strong>Dandruff &amp; Itchy Scalp Solution</strong>
+                <span>Soothing scalp detox and anti-dandruff conditioning therapy.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="salon-photo-card">
+            <img src="assets/salon-treatment.png" alt="Relaxing salon hair wash and scalp treatment" />
+          </div>
+        </div>
+
+        <!-- Booking Form Card -->
+        <div class="booking-card" id="booking">
+          <h3>Book a Salon Appointment</h3>
+          <p>Reserve your session in Karu, Abuja or request a home service visit.</p>
+          <form id="bookingForm" class="booking-form">
+            <div class="form-group">
+              <label for="bookName">Full Name</label>
+              <input type="text" id="bookName" required placeholder="e.g. Chidinma Okafor" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bookPhone">Phone / WhatsApp</label>
+                <input type="tel" id="bookPhone" required placeholder="e.g. 0803 123 4567" />
+              </div>
+              <div class="form-group">
+                <label for="bookDate">Preferred Date</label>
+                <input type="date" id="bookDate" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="bookService">Select Service</label>
+              <select id="bookService" required>
+                <option value="">Choose a salon service...</option>
+                <option value="Hair Revamp & Styling">Hair Revamp &amp; Styling</option>
+                <option value="Wig Restoration">Wig Restoration</option>
+                <option value="Custom Wig Making">Custom Wig Making</option>
+                <option value="Hair Steaming & Therapy">Hair Steaming &amp; Therapy</option>
+                <option value="Organic Hair Treatments">Organic Hair Treatments</option>
+                <option value="Hair Loss & Breakage Solutions">Hair Loss &amp; Breakage Solutions</option>
+                <option value="Dandruff & Itchy Scalp Solution">Dandruff &amp; Itchy Scalp Solution</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Service Location</label>
+              <div class="radio-pills">
+                <label class="radio-pill">
+                  <input type="radio" name="bookLocation" value="In-Salon (Karu, Abuja)" checked />
+                  <span>In-Salon (Karu, Abuja)</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="bookLocation" value="Home Service (Abuja)" />
+                  <span>Home Service</span>
+                </label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="bookNotes">Hair Notes (Optional)</label>
+              <textarea id="bookNotes" rows="2" placeholder="Natural/relaxed hair, kids appointment, or specific style..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Request Appointment</button>
+          </form>
+
+          <div class="booking-confirmation hidden" id="bookingConfirmation">
+            <div class="confirm-icon">✓</div>
+            <h4>Appointment Request Ready!</h4>
+            <p id="bookingSummaryText"></p>
+            <div class="confirm-actions">
+              <a href="#" id="bookingWhatsappLink" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Send to WhatsApp (0705 887 2397)</a>
+              <button type="button" id="resetBookingBtn" class="btn btn-outline btn-full">Book Another Session</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Care Packages & Broader Range -->
+  <section class="section" id="packages">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Curated Bundles</span>
+        <h2>Packages &amp; Everyday Care</h2>
+        <p>Thoughtfully grouped hair care packages for families, children, and complete hair revitalization.</p>
+      </div>
+
+      <div class="packages-grid" id="packagesGrid"></div>
+
+      <div class="household-banner">
+        <div>
+          <span class="badge-pill">Expanding Care Line</span>
+          <h3>Personal &amp; Household Care</h3>
+          <p>Beyond hair care, Roy's Beauty Care also crafts practical everyday essentials including <strong>Dish Wash</strong>, <strong>Bleach &amp; Stain Remover</strong>, <strong>Nail Polish Remover</strong>, <strong>Hair Shine Oil</strong>, <strong>Antiseptic</strong>, and <strong>Air Freshener</strong>.</p>
+        </div>
+        <a href="https://wa.me/2347058872397?text=Hello%20Roy's%20Beauty%20Care!%20I%20would%20like%20to%20inquire%20about%20your%20personal%20and%20household%20care%20products." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Inquire on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section section-botanical" id="about">
+    <div class="container about-grid">
+      <div class="about-images">
+        <img src="assets/model-studio.png" alt="Woman holding a wooden tray of Roy's Beauty Care hair products" class="about-img-main" />
+      </div>
+      <div class="about-content">
+        <span class="eyebrow">Our Purpose</span>
+        <h2>Making Hair Care Accessible, Practical &amp; Joyful</h2>
+        <p>
+          Roy's Beauty Care is a Nigerian beauty and hair care brand built around a simple truth: hair care is a regular part of life—a source of confidence, self-expression, and connection with family and culture.
+        </p>
+        <p>
+          We know the real challenges our customers face: dryness, breakage, dandruff, difficult detangling, and the uncertainty of choosing products that actually work. By combining herbal-inspired products for home routines with professional salon care, we help women, mothers, children, and men enjoy their hair without stress.
+        </p>
+        <div class="about-traits">
+          <span>Caring &amp; Warm</span>
+          <span>Practical Routines</span>
+          <span>Natural Representation</span>
+          <span>Family-Friendly</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand-logo brand-logo-footer" aria-label="Roy's Beauty Care Home">
+          <img src="assets/logo-mark.png" alt="Roy's Beauty Care logo mark" class="brand-mark" />
+          <div class="brand-text">
+            <span class="brand-name">ROY'S BEAUTY CARE</span>
+            <span class="brand-tagline">— empower your natural beauty &amp; glory —</span>
+          </div>
+        </a>
+        <p>Empowering your natural beauty &amp; glory through herbal hair care products and professional salon services.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit &amp; Delivery</h4>
+        <p><strong>Location:</strong> Karu, Abuja, Nigeria</p>
+        <p><strong>Home Service:</strong> Available across Abuja</p>
+        <p><strong>Delivery:</strong> Nationwide delivery across Nigeria</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Talk to Us</h4>
+        <p><strong>Call:</strong> <a href="tel:+2347084105372">0708 410 5372</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/2347058872397" target="_blank" rel="noopener noreferrer">0705 887 2397</a></p>
+        <p><strong>Socials:</strong> @roy'sbeautycare</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>&copy; 2026 Roy's Beauty Care. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Bag Drawer -->
+  <div class="drawer-backdrop hidden" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Your Hair Care Bag</h3>
+      <button class="close-drawer" id="closeCartBtn" aria-label="Close bag">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer">
+      <!-- Populated by app.js -->
+    </div>
+    <div class="drawer-footer">
+      <div class="form-group">
+        <label for="orderCustomerName">Your Name</label>
+        <input type="text" id="orderCustomerName" placeholder="e.g. Amina Bello" />
+      </div>
+      <div class="form-group">
+        <label for="orderDeliveryCity">Delivery Location</label>
+        <input type="text" id="orderDeliveryCity" placeholder="e.g. Karu, Abuja or Lagos" />
+      </div>
+      <button class="btn btn-primary btn-full" id="whatsappOrderBtn">Order via WhatsApp (0705 887 2397)</button>
+      <button class="btn btn-outline btn-full btn-sm" id="copyOrderBtn">Copy Order Summary</button>
+      <p class="drawer-note" id="copyFeedback"></p>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
