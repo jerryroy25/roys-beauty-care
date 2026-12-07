@@ -6,6 +6,7 @@ const PRODUCTS = [
     name: "Organic Hair Shampoo",
     category: "cleansing",
     categoryLabel: "Cleansing & Prep",
+    image: "assets/product-shampoo.jpg",
     description:
       "A gentle cleansing product enriched with natural extracts to remove residue buildup and leave hair feeling cleaner, softer, and more manageable.",
     tags: ["Buildup Removal", "Soft & Clean", "Kids & Adults"],
@@ -15,6 +16,7 @@ const PRODUCTS = [
     name: "Anti-Dandruff Hair Conditioner",
     category: "scalp",
     categoryLabel: "Scalp & Conditioning",
+    image: "assets/product-conditioner.jpg",
     description:
       "Refreshes and conditions both scalp and hair, helping manage dryness while supporting softer, shinier, easier-to-detangle strands.",
     tags: ["Scalp Refresh", "Moisture", "Shine"],
@@ -24,6 +26,7 @@ const PRODUCTS = [
     name: "Ambunu Powder",
     category: "cleansing",
     categoryLabel: "Herbal Steam Treatment",
+    image: "assets/product-ambunu.jpg",
     description:
       "A plant-based hair steaming treatment for natural and relaxed hair—ideal where dryness, difficult detangling, and breakage are concerns.",
     tags: ["Steaming", "Natural & Relaxed", "Detangling"],
@@ -33,6 +36,7 @@ const PRODUCTS = [
     name: "Magic Natural Herbal Anti-Breakage (Agboh)",
     category: "growth",
     categoryLabel: "Strength & Protection",
+    image: "assets/product-agboh.jpg",
     description:
       "Herbal-inspired hair care treatment designed to deeply nourish and help protect vulnerable strands against breakage and shedding.",
     tags: ["Anti-Breakage", "Herbal Care", "Strength"],
@@ -42,6 +46,7 @@ const PRODUCTS = [
     name: "Magic Anti-Dandruff Hair Cream",
     category: "scalp",
     categoryLabel: "Scalp & Daily Care",
+    image: "assets/product-hair-cream.jpg",
     description:
       "A soothing hair cream formulated for scalp and hair care, especially for customers experiencing dryness, dandruff, and scalp discomfort.",
     tags: ["Anti-Dandruff", "Itchy Scalp", "Daily Moisture"],
@@ -51,6 +56,7 @@ const PRODUCTS = [
     name: "Essential Hair Growth Oil",
     category: "growth",
     categoryLabel: "Nourish & Seal",
+    image: "assets/product-growth-oil.jpg",
     description:
       "A nourishing hair oil designed to support hair maintenance, reduce breakage, help manage split ends, and keep hair conditioned.",
     tags: ["Growth Support", "Split Ends", "Scalp Massage"],
@@ -60,6 +66,7 @@ const PRODUCTS = [
     name: "Magic Herbal Hair Butter",
     category: "growth",
     categoryLabel: "Softening & Styling",
+    image: "assets/product-butter.jpg",
     description:
       "A rich herbal hair butter that nourishes, conditions, softens, and improves manageability—making detangling and styling effortless.",
     tags: ["Deep Moisture", "Easy Styling", "Softening"],
@@ -148,6 +155,9 @@ function renderProducts() {
       (p) => `
     <article class="product-card">
       <div>
+        <div class="product-img-wrap">
+          <img src="${p.image}" alt="${p.name}" loading="lazy" />
+        </div>
         <div class="product-category">${p.categoryLabel}</div>
         <h3>${p.name}</h3>
         <p>${p.description}</p>
